@@ -25,10 +25,16 @@ media_player:
   - platform: elkoep_lara
     host: 192.168.1.2
     name: kitchen_lara
+    username: !secret lara_user
+    password: !secret lara_pass
 ```
 
-***
 ElkoEP Lara is always on device, so turn on or off are not supported.
-This is initial version so configured password are not supported - only default.
+For password settings add into your secrets.yaml username and password. Username (default: admin) and password (default: elkoep) are optional. If you use custom credentials, add them to your secrets.yaml:
+
+```yaml
+lara_user: admin
+lara_pass: <your password>
+```
 
 ***
